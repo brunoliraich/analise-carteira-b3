@@ -1,8 +1,8 @@
-# Análise de risco e retorno de uma carteira de ações da B3
+# Análise de Risco e Retorno de uma Carteira de Ações da B3
 
 Projeto educacional em Python que analisa cinco ações brasileiras entre dezembro de 2021 e dezembro de 2026 e compara a carteira com o Ibovespa e com a Selic.
 
-## Pergunta do projeto
+## Pergunta do Projeto
 
 Uma carteira diversificada de ações da B3 compensou o risco em relação ao Ibovespa e à renda fixa?
 
@@ -39,7 +39,7 @@ Uma carteira diversificada de ações da B3 compensou o risco em relação ao Ib
 
 Sharpe por ação: Petrobras 0,72, Itaú 0,41, WEG 0,05, Vale menos 0,17 e Ambev menos 0,22.
 
-## Principais conclusões
+## Principais Conclusões
 
 - A carteira de pesos iguais superou o Ibovespa, mas o resultado dependeu muito da Petrobras.
 - Itaú e Ambev formaram o par mais correlacionado (0,40), e Petrobras e WEG o menos correlacionado (0,07), o que mostra o benefício da diversificação.
